@@ -1,5 +1,3 @@
-# Differences between Gowon and the Who Knows bot?
-
 ## Main Features
 
 ### Improved crowns game
